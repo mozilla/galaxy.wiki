@@ -93,7 +93,7 @@ Developer profiles
 8. A developer/reviewer/admin should be able to be able to look up private analytics for a game.
 
 
-# We need testing
+# We need tests
 
 1. All API endpoints should be thoroughly unit-tested.
 2. All UI functions should be thoroughly unit-tested and views should be thoroughly end-to-end-tested.
