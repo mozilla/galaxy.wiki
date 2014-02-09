@@ -52,9 +52,7 @@
     "status": "pending",
     "videos": [
         {
-            "type": "webm",
-            "src": "http://localhost:5000/static/uploads/videos/batman-arkham-origins/walkthrough.webm",
-            "width": 500
+            "src": "http://www.youtube.com/watch?v=ia8bhFoqkVE"
         }
     ]
 }
