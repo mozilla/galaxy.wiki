@@ -88,6 +88,10 @@ Feel free to steal that.
 
 # Testing someone else's patch locally
 
+First start in a clean branch:
+
+    git checkout master && git checkout -b someones-patch 
+
 Using [`hub`](http://hub.github.com/):
 
     hub cherry-pick 'https://github.com/cvan/galaxy/pull/43'
