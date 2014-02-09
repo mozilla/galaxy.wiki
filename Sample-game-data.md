@@ -49,6 +49,7 @@
         }
     ],
     "slug": "mario-bros",
+    "status": "pending",
     "videos": [
         {
             "type": "webm",
