@@ -34,7 +34,7 @@
         "zh-TW"
     ],
     "modified": "2014-01-05T00:12:45.192Z",
-    "name": "Batman: Arkham Origins",
+    "name": "Mario Bros",
     "privacy_policy": "http://cvan.github.io/privacy-policy/",
     "screenshots": [
         {
