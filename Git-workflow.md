@@ -85,3 +85,13 @@ In my global `~/.gitconfig` I have an alias called `git get`:
         get = "!f() { echo Merging $1 && git checkout master && git pull && git submodule sync && git submodule update --recursive && git checkout $1 && git rebase master && git checkout master && git merge $1; }; f"
 
 Feel free to steal that.
+
+# Testing someone else's patch locally
+
+Using [`hub`](http://hub.github.com/):
+
+    hub cherry-pick 'https://github.com/cvan/galaxy/pull/43'
+
+Or this way:
+
+    curl 'https://github.com/cvan/galaxy/pull/43.patch' | git am
