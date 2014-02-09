@@ -6,13 +6,13 @@ If you want to just be spoonfed the commands, keep reading.
 
 We're going to talk about two git repositories:
 
-   * `origin` will be the main zamboni repo at http://github.com/cvan/galaxy
+   * `origin` will be the main galaxy repo at http://github.com/cvan/galaxy
    * `yourusername` will be your fork at http://github.com/yourusername/galaxy
 
 There should be something like this in your `.git/config` already:
 
     [remote "origin"]
-        url = git://github.com/zachriggle/team-medtronic-webapp-v2.git
+        url = git://github.com/cvan/galaxy.git
         fetch = +refs/heads/*:refs/remotes/origin/*
 
 Now we'll set up your master to pull directly from the upstream (`origin`) repo:
