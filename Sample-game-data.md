@@ -51,7 +51,7 @@
             "height": 1024,
             "src": "http://www.mariowiki.com/images/f/fc/SuperMarioBrosArtwork2.jpg",
             "width": 673
-         }
+        }
     ],
     "slug": "mario-bros",
     "status": "pending",
