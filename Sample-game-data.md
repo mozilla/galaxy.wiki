@@ -25,6 +25,7 @@
             "width": "64"
         }
     ],
+    "id": "66396060-87ef-4a77-8c12-e1e171b55e89",
     "license": "Public Domain",
     "locales": [
         "en-US",
