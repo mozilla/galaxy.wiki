@@ -38,15 +38,20 @@
     "privacy_policy": "http://cvan.github.io/privacy-policy/",
     "screenshots": [
         {
-            "height": 448,
-            "src": "https://f.cloud.github.com/assets/279498/2118177/3633f042-90f7-11e3-9b61-fbbda3d39493.png",
-            "width": 512
+            "height": 1024,
+            "src": "http://www.digitaltrends.com/wp-content/uploads/2011/02/nintendo-new-super-mario-bros-ds-art-screenshot.jpg",
+            "width": 573
         },
         {
-            "height": 305,
-            "src": "http://localhost:5000/static/uploads/img/mario-bros/mario-bros-0.png",
-            "width": 567
-        }
+            "height": 1024,
+            "src": "http://splitkick.com/wp-content/uploads/2013/01/newsuper2img.jpg",
+            "width": 576
+        },
+        {
+            "height": 1024,
+            "src": "http://www.mariowiki.com/images/f/fc/SuperMarioBrosArtwork2.jpg",
+            "width": 673
+         }
     ],
     "slug": "mario-bros",
     "status": "pending",
