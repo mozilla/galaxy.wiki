@@ -57,9 +57,8 @@
     "slug": "mario-bros",
     "status": "pending",
     "videos": [
-        {
-            "src": "http://www.youtube.com/watch?v=ia8bhFoqkVE"
-        }
+        "http://www.youtube.com/embed/mX48y24t9iU",
+        "http://vimeo.com/14628852"
     ]
 }
 ```
