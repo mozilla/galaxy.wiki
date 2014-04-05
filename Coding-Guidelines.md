@@ -13,7 +13,7 @@ We are extremely strict about the coding style and insist that contributors adop
 - The [**nunjucks**](http://jlongster.github.io/nunjucks/) templating language is being used to dynamically generate markup. 
 - Plain text being used in template files have to be [**l10n**](http://en.wikipedia.org/wiki/Language_localisation) localised using `{{ _('<text here>') }}`. Here's an example: `<h2>{{ _('Games you are playing') }}</h2>`. 
 - Space after `{{`, `{%` and before `}}`, `%}`.
-- Media files can be linked using a helper function: `{{ media(...) }}`.
+- The full path for media files can be obtained using the helper function: `{{ media(<path within media folder>) }}`.
 - Nunjuck comments are preferred over HTML comments.
 - Use **2 spaces** for indentation.
 - Use **double quotes** for HTML attributes.
@@ -21,14 +21,14 @@ We are extremely strict about the coding style and insist that contributors adop
 
 ## CSS
 
-- We use a CSS pre-processer [**Stylus**](https://github.com/LearnBoost/stylus) for efficient writing of CSS code. 
+- We use a CSS pre-processer, [**Stylus**](https://github.com/LearnBoost/stylus) for efficient writing of CSS code. 
 However, note that an older version (0.32) is being used; braces are still required.
-- Make your CSS edits to the `.styl` files only. Upon modification to a `***.styl` file, the corresponding `***.styl.css` file will be compiled. Note that the `.styl.css` files are being `gitignored` and changes made in them will not be tracked.
+- Make your CSS edits to the `.styl` files only. Upon modification to a `*.styl` file, the corresponding `*.styl.css` file will be compiled. Note that the `.styl.css` files are being `gitignored` and changes made in them will not be tracked.
 - We insist that CSS properties within a selector should be listed in alphabetical order. Else, you will receive a :fries: comment (meaning wrong-order) when your code is being reviewed.
 - Hex values for colors should be written in lower-case.
 - No inline-styles please.
-- 0 values do not have units.
-- If a particular value is being used in many places/files, add them to the `variables.styl` file.
+- Do not add units to 0 values.
+- If a particular value is being used in many places, add them to the `variables.styl` file.
 - Use **4 spaces** for indentation.
 - Use **single quotes** if needed.
 
