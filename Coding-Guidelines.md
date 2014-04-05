@@ -15,6 +15,7 @@ We are extremely strict about the coding style and insist that contributors adop
 - Space after `{{`, `{%` and before `}}`, `%}`.
 - The full path for media files can be obtained using the helper function: `{{ media(<path within media folder>) }}`.
 - Nunjuck comments are preferred over HTML comments.
+- Omit the `/` in self-closing tags (e.g. `img`, `br`) in HTML5.
 - Use **2 spaces** for indentation.
 - Use **double quotes** for HTML attributes.
 - Use **single quotes** for nunchucks templating code (because it is considered JavaScript).
