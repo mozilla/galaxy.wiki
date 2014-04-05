@@ -8,7 +8,7 @@ We are extremely strict about the coding style and insist that contributors adop
 - [CamelCase](http://en.wikipedia.org/wiki/CamelCase) for variables and function names.
 - Newline at end of files.
 
-## HTML Files
+## HTML
 
 - The [**nunjucks**](http://jlongster.github.io/nunjucks/) templating language is being used to dynamically generate markup. 
 - Plain text being used in template files have to be [**l10n**](http://en.wikipedia.org/wiki/Language_localisation) localised using `{{ _('<text here>') }}`. Here's an example: `<h2>{{ _('Games you're playing') }}</h2>`. 
@@ -19,7 +19,7 @@ We are extremely strict about the coding style and insist that contributors adop
 - Use **double quotes** for HTML attributes.
 - Use **single quotes** for nunchucks templating code (because it is considered JavaScript).
 
-## CSS Files
+## CSS
 
 - We use a CSS pre-processer [Stylus](https://github.com/LearnBoost/stylus) for efficient writing of CSS code. 
 However, note that an older version (0.32) is being used; braces are still required.
