@@ -50,7 +50,6 @@ If you'd like to run the server for development, consider using `nodemon` instea
 ```
 $ npm install nodemon -g
 $ nodemon app.js
-
 ```
 
 Nodemon watches the files and automatically restarts the server when there are changes made.
