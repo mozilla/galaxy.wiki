@@ -13,7 +13,7 @@ We are extremely strict about the coding style and insist that contributors adop
 - The [**nunjucks**](http://jlongster.github.io/nunjucks/) templating language is being used to dynamically generate markup. 
 - Plain text being used in template files have to be [**l10n**](http://en.wikipedia.org/wiki/Language_localisation) localised using `{{ _('<text here>') }}`. Here's an example: `<h2>{{ _('Games you're playing') }}</h2>`. 
 - Space after `{{`, `{%` and before `}}`, `%}`.
-- Media files can be linked using a helper function: `{{ media(...) }}.
+- Media files can be linked using a helper function: `{{ media(...) }}`.
 - Nunjuck comments are preferred over HTML comments.
 - Use **2 spaces** for indentation.
 - Use **double quotes** for HTML attributes.
