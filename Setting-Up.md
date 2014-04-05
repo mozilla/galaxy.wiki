@@ -1,4 +1,4 @@
-The Mozilla Galaxy project is broken up into two components: the front end ([galaxy](https://github.com/cvan/galaxy/)) and the back end ([galaxy-api](https://github.com/cvan/galaxy-api/)). Galaxy is a single-page application that makes RESTful calls to the back end.
+The Mozilla Galaxy project is broken up into two components: the ([**galaxy**](https://github.com/cvan/galaxy/)) front end and the ([**galaxy-api**](https://github.com/cvan/galaxy-api/)) back end. The front end is a single-page application that makes RESTful calls to the back end.
 
 ## Installation
 
@@ -40,3 +40,20 @@ $ cp settings_local.js.dist settings_local.js
 
 # Start the server
 $ npm start
+
+# Start the redis server
+$ redis-server
+```
+
+If you'd like to run the server for development, consider using `nodemon` instead:
+
+```
+$ npm install nodemon -g
+$ nodemon app.js
+
+```
+
+Nodemon watches the files and automatically restarts the server when there are changes made.
+
+After running the front end, back end and the redis server, go to [http://localhost:8675](http://localhost:8675) to view Galaxy in action.
+
