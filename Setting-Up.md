@@ -26,7 +26,7 @@ $ damper
 
 Clone/make a fork of the back end repository **Galaxy-api**: [git@github.com:cvan/galaxy-api.git](git@github.com:cvan/galaxy-api.git).
 
-We use a node.js server to serve HTTP requests and [Redis](http://redis.io/) for data persistence.
+We use a [node.js](http://nodejs.org/) server to serve HTTP requests and [Redis](http://redis.io/) for data persistence.
 
 ```
 # Install redis via homebrew
