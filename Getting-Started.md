@@ -4,7 +4,7 @@ The Mozilla Galaxy project is broken up into two components: the ([**galaxy**](h
 
 #### Front End
 
-Clone/make a fork of the front end repository **Galaxy**: [git@github.com:cvan/galaxy.git](git@github.com:cvan/galaxy.git).
+Clone/make a fork of the front end repository **Galaxy**([git@github.com:cvan/galaxy.git](git@github.com:cvan/galaxy.git)).
 
 The front end framework being used is **Mozilla [Commonplace](https://github.com/mozilla/commonplace)** that is powering the Firefox Marketplace. Refer to the Commonplace [Wiki](https://github.com/mozilla/commonplace/wiki/_pages) for documentation on usage of the framework.
 
@@ -24,7 +24,7 @@ $ damper
 
 #### Back End
 
-Clone/make a fork of the back end repository **Galaxy-api**: [git@github.com:cvan/galaxy-api.git](git@github.com:cvan/galaxy-api.git).
+Clone/make a fork of the back end repository **Galaxy-api**)[git@github.com:cvan/galaxy-api.git](git@github.com:cvan/galaxy-api.git)).
 
 We use a [node.js](http://nodejs.org/) server to serve HTTP requests and [Redis](http://redis.io/) for data persistence.
 
