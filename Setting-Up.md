@@ -45,14 +45,12 @@ $ npm start
 $ redis-server
 ```
 
-If you'd like to run the server for development, consider using `nodemon` instead:
+If you'd like to run the server for development, consider using `nodemon` instead. Nodemon watches the files and automatically restarts the server when there are changes made.
 
 ```
 $ npm install nodemon -g
 $ nodemon app.js
 ```
-
-Nodemon watches the files and automatically restarts the server when there are changes made.
 
 After running the front end, back end and the redis server, go to [http://localhost:8675](http://localhost:8675) to view Galaxy in action.
 
