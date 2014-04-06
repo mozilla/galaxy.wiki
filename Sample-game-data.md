@@ -36,7 +36,7 @@
     ],
     "modified": "2014-01-05T00:12:45.192Z",
     "name": "Mario Bros",
-    "number_of_players": 2
+    "number_of_players": 2,
     "privacy_policy": "http://cvan.github.io/privacy-policy/",
     "screenshots": [
         {
