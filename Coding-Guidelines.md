@@ -39,5 +39,6 @@ However, note that an older version (0.32) is being used; braces are still requi
 - Use event delegates for attaching event listeners to a page. Read up more [here](http://davidwalsh.name/event-delegate). Define event listeners outside of the builder callback so that the event listeners don't have to be created/destroyed on every page load/unload.
 - Plain text strings have to be localized using `gettext('<text>')`.
 - If `$(this)` is being used more than once within a function, create a local variable `var $this = $(this);`.
+- Place a dollar sign before any variable that is a Jquery Object
 - Semi-colons at the end of line.
 - Do not start opening braces on a new line.
