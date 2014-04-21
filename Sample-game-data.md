@@ -40,19 +40,25 @@
     "privacy_policy": "http://cvan.github.io/privacy-policy/",
     "screenshots": [
         {
-            "height": 1024,
-            "src": "http://www.digitaltrends.com/wp-content/uploads/2011/02/nintendo-new-super-mario-bros-ds-art-screenshot.jpg",
-            "width": 573
-        },
-        {
-            "height": 1024,
-            "src": "http://splitkick.com/wp-content/uploads/2013/01/newsuper2img.jpg",
-            "width": 576
-        },
-        {
-            "height": 1024,
-            "src": "http://www.mariowiki.com/images/f/fc/SuperMarioBrosArtwork2.jpg",
-            "width": 673
+            "4_3": [
+                {
+                    "height": 1024,
+                    "src": "http://una-org.github.io/img/ss-nutty-ninjas.jpg",
+                    "width": 573
+                },
+                {
+                    "height": 1024,
+                    "src": "http://una-org.github.io/img/ss-nutty-ninjas-2.jpg",
+                    "width": 576
+                }
+            ],
+            "16_9": [
+                {
+                    "height": 1024,
+                    "src": "http://una-org.github.io/img/ss-nutty-ninjas.jpg",
+                    "width": 573
+                }
+            ]
         }
     ],
     "slug": "mario-bros",
