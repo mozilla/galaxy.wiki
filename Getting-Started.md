@@ -1,12 +1,12 @@
-The Mozilla Galaxy project is broken up into two components: the ([**galaxy**](https://github.com/cvan/galaxy/)) front end and the ([**galaxy-api**](https://github.com/cvan/galaxy-api/)) back end. The front end is a single-page application that makes RESTful calls to the back end.
+The Mozilla Galaxy project is broken up into two components: the front end ([**galaxy**](https://github.com/cvan/galaxy/)) and the back end ([**galaxy-api**](https://github.com/cvan/galaxy-api/)). The front end is a single-page application that makes RESTful calls to the back end.
 
 ## Installation
 
 #### Front End
 
-Clone/make a fork of the front end repository **Galaxy** ([git@github.com:cvan/galaxy.git](git@github.com:cvan/galaxy.git)).
+Clone or fork the front end repository **galaxy** ([git@github.com:cvan/galaxy.git](git@github.com:cvan/galaxy.git)).
 
-The front end framework being used is **Mozilla [Commonplace](https://github.com/mozilla/commonplace)** that is powering the Firefox Marketplace. Refer to the Commonplace [Wiki](https://github.com/mozilla/commonplace/wiki/_pages) for documentation on usage of the framework.
+The front end framework being used is **[Mozilla Commonplace](https://github.com/mozilla/commonplace)**, the same framework that powers the Firefox Marketplace. Refer to the [Commonplace wiki](https://github.com/mozilla/commonplace/wiki/_pages) for documentation on usage of the framework.
 
 ```
 # Install commonplace
@@ -24,7 +24,7 @@ $ damper
 
 #### Back End
 
-Clone/make a fork of the back end repository **Galaxy-api** ([git@github.com:cvan/galaxy-api.git](git@github.com:cvan/galaxy-api.git)).
+Clone/make a fork of the back end repository **galaxy-api** ([git@github.com:cvan/galaxy-api.git](git@github.com:cvan/galaxy-api.git)).
 
 We use a [**node.js**](http://nodejs.org/) server to serve HTTP requests and [**Redis**](http://redis.io/) for data persistence.
 
@@ -52,5 +52,5 @@ $ npm install nodemon -g
 $ nodemon app.js
 ```
 
-After running the front end, back end and the redis server, go to [http://localhost:8675](http://localhost:8675) to view Galaxy in action.
+After running the front end, back end and the Redis server, go to [http://localhost:8675](http://localhost:8675) to view Galaxy in action.
 
